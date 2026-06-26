@@ -1,0 +1,74 @@
+{
+  "windows": {
+    "global": {
+      "n_points": 77,
+      "relative_L2_R": 20064.131299580695,
+      "MAE_R": 1.0001242705078284,
+      "RMSE_R": 1.0001242885548773,
+      "NRMSE_R": 4118429.7879192005,
+      "max_pointwise_R": 1.0005943689191712,
+      "relative_L2_V": 1.0064228469570637,
+      "MAE_V": 0.06499505363218483,
+      "RMSE_V": 0.07173919020772809,
+      "NRMSE_V": 0.7173919020772809,
+      "max_pointwise_V": 0.1
+    },
+    "collapse": {
+      "n_points": 8,
+      "relative_L2_R": 20107.790309111922,
+      "MAE_R": 1.000523922427539,
+      "RMSE_R": 1.0005239235582541,
+      "NRMSE_R": 402122745.2514237,
+      "max_pointwise_R": 1.0005943689191712,
+      "relative_L2_V": 1.2077601725683007,
+      "MAE_V": 0.009374889127870795,
+      "RMSE_V": 0.010527375299850454,
+      "NRMSE_V": 0.7139161024003345,
+      "max_pointwise_V": 0.016740538278275503
+    },
+    "pre_collapse": {
+      "n_points": 76,
+      "relative_L2_R": 20063.53508970816,
+      "MAE_R": 1.000118085002416,
+      "RMSE_R": 1.0001181018141847,
+      "NRMSE_R": 4118941.479438535,
+      "max_pointwise_R": 1.0005777409699523,
+      "relative_L2_V": 1.0064159335991223,
+      "MAE_V": 0.06581955040594131,
+      "RMSE_V": 0.07220912014260449,
+      "NRMSE_V": 0.7344140418564361,
+      "max_pointwise_V": 0.1
+    },
+    "rebound": {
+      "n_points": 0,
+      "relative_L2_R": null,
+      "MAE_R": null,
+      "RMSE_R": null,
+      "NRMSE_R": null,
+      "max_pointwise_R": null,
+      "relative_L2_V": null,
+      "MAE_V": null,
+      "RMSE_V": null,
+      "NRMSE_V": null,
+      "max_pointwise_V": null
+    }
+  },
+  "events": {
+    "t_c_error": {
+      "absolute_error": 0.0,
+      "relative_error": 0.0
+    },
+    "R_min_error": {
+      "absolute_error": 0.9999502428411652,
+      "relative_error": 20096.61054324723
+    },
+    "V_max_error": {
+      "absolute_error": 0.09766670117330874,
+      "relative_error": 0.9766670117330873
+    },
+    "spurious_oscillations": {
+      "has_spurious_oscillations": false,
+      "n_zero_crossings": 1
+    }
+  }
+}

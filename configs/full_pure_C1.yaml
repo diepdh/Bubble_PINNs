@@ -1,0 +1,15 @@
+# C1 case — full pure PINN config (best working config)
+case: C1
+reference_calibration: true
+n_windows: 1
+max_adam_steps: 5000
+n_initial_colloc: 400
+n_refine: 0
+lbfgs_finish: 2000
+gate_rms: 0.001
+gate_p95: 0.01
+gate_max: 0.1
+subdomain_config:
+  - {hidden_dim: 64, num_layers: 4, lr: 0.001, n_collocation: 250}
+  - {hidden_dim: 64, num_layers: 4, lr: 0.001, n_collocation: 250}
+  - {hidden_dim: 64, num_layers: 4, lr: 0.001, n_collocation: 250}

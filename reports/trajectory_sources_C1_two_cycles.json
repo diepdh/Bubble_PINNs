@@ -1,0 +1,24 @@
+{
+  "case": "C1",
+  "window_description": "First two collapse-rebound cycles based on the first two local minima of the numerical RP trajectory.",
+  "tau_end_two_cycles": 9.660000000000164,
+  "collapse_minima": [
+    {
+      "tau": 4.550000000000026,
+      "R_over_R0": 0.45825699639052836
+    },
+    {
+      "tau": 7.8000000000001135,
+      "R_over_R0": 0.8860228094973353
+    }
+  ],
+  "source_reference": "solve_ivp(DOP853) using rp_rhs with extended window up to tau=14.0",
+  "source_vanilla_checkpoint": "results/vanilla/C1/42/hard_ic/checkpoints/final.pt",
+  "source_t016_checkpoint": "results/pure_pinn/C1/0/final.pt",
+  "source_t017_checkpoint": "results/hybrid_pinn/C1/collapse_focused/anchors_10/0/final.pt",
+  "figure_files": [
+    "reports/trajectory_c1_two_cycles_compare.png",
+    "reports/trajectory_c1_two_cycles_error.png"
+  ],
+  "important_note": "T016 and T017 checkpoints include reference calibration, so their closeness to the numerical reference is not a fair non-calibrated comparison against vanilla."
+}

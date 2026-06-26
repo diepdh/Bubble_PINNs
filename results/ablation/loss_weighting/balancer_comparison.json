@@ -1,0 +1,52 @@
+{
+  "FixedWeights": {
+    "initial": {
+      "kinematic_residual": 1.0,
+      "dynamic_residual": 1.0
+    },
+    "final": {
+      "kinematic_residual": 1.0,
+      "dynamic_residual": 1.0
+    }
+  },
+  "GradientNorm": {
+    "initial": {
+      "kinematic_residual": 2.3560301507537686,
+      "dynamic_residual": 0.8649399399399399
+    },
+    "final": {
+      "kinematic_residual": 25141.38320788189,
+      "dynamic_residual": 0.5000099440399264
+    }
+  },
+  "Uncertainty": {
+    "initial": {
+      "kinematic_residual": 1.0,
+      "dynamic_residual": 1.0
+    },
+    "final": {
+      "kinematic_residual": 430.5803427704674,
+      "dynamic_residual": 9.538918242991796
+    }
+  },
+  "SoftAdapt": {
+    "initial": {
+      "kinematic_residual": 1.0,
+      "dynamic_residual": 1.0
+    },
+    "final": {
+      "kinematic_residual": 0.5002501250625306,
+      "dynamic_residual": 0.4997498749374688
+    }
+  },
+  "AugmentedLagrangian": {
+    "initial": {
+      "kinematic_residual": 0.500995,
+      "dynamic_residual": 0.50999
+    },
+    "final": {
+      "kinematic_residual": 0.6990050417654641,
+      "dynamic_residual": 9.99337318395962
+    }
+  }
+}

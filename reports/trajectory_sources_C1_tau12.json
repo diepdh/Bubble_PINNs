@@ -1,0 +1,30 @@
+{
+  "case": "C1",
+  "tau_end": 12.0,
+  "reference_minima_detected": [
+    {
+      "tau": 4.550000000000026,
+      "R_over_R0": 0.45825699639052836,
+      "index": 455
+    },
+    {
+      "tau": 7.8000000000001135,
+      "R_over_R0": 0.8860228094973353,
+      "index": 780
+    },
+    {
+      "tau": 11.130000000000203,
+      "R_over_R0": 0.4461659438903754,
+      "index": 1113
+    }
+  ],
+  "source_reference": "solve_ivp(DOP853) using rp_rhs on window tau <= 12",
+  "source_vanilla_checkpoint": "results/vanilla/C1/42/hard_ic/checkpoints/final.pt",
+  "source_t016_checkpoint": "results/pure_pinn/C1/0/final.pt",
+  "source_t017_checkpoint": "results/hybrid_pinn/C1/collapse_focused/anchors_10/0/final.pt",
+  "figure_files": [
+    "reports/trajectory_c1_tau12_compare.png",
+    "reports/trajectory_c1_tau12_error.png"
+  ],
+  "important_note": "T016 and T017 checkpoints include reference calibration and were accepted on a shorter window, so tau>6 behavior should be read as extrapolation rather than a fair in-domain comparison."
+}

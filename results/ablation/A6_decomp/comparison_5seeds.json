@@ -1,0 +1,116 @@
+{
+  "seeds": {
+    "0": {
+      "decomposition": {
+        "global_L2": 0.2379190430571601,
+        "collapse_L2": 0.30700787146639397,
+        "phase_L2": 0.12261872969079539,
+        "t_c_error_rel": 0.2404006677796366,
+        "R_min_error_rel": 0.5858579368679653,
+        "interface_R12_mismatch": 3.1061904942474666e-06,
+        "interface_V12_mismatch": 1.8016963609978545e-05,
+        "interface_R23_mismatch": 2.2758026457794868e-06,
+        "interface_V23_mismatch": 1.9173896055094813e-05,
+        "interface_pass": true
+      },
+      "causal": {
+        "global_L2": 0.5754879488748018,
+        "collapse_L2": 0.7890714244040299,
+        "phase_L2": 0.09684806822879331,
+        "t_c_error_rel": 0.7310850750917991,
+        "R_min_error_rel": 1.1808723877780485
+      }
+    },
+    "1": {
+      "decomposition": {
+        "global_L2": 0.23222210230739437,
+        "collapse_L2": 0.2989147456184376,
+        "phase_L2": 0.12171379655304461,
+        "t_c_error_rel": 0.2404006677796366,
+        "R_min_error_rel": 0.6851360548402308,
+        "interface_R12_mismatch": 5.6561414227670515e-06,
+        "interface_V12_mismatch": 5.91629318282372e-06,
+        "interface_R23_mismatch": 4.190529194201803e-06,
+        "interface_V23_mismatch": 3.453819233842343e-05,
+        "interface_pass": true
+      },
+      "causal": {
+        "global_L2": 0.5622445988136556,
+        "collapse_L2": 0.7712028076860766,
+        "phase_L2": 0.09197482344350323,
+        "t_c_error_rel": 0.7465928289687376,
+        "R_min_error_rel": 1.1820900294448946
+      }
+    },
+    "2": {
+      "decomposition": {
+        "global_L2": 0.23168360482609365,
+        "collapse_L2": 0.2981263139886105,
+        "phase_L2": 0.12168961498750965,
+        "t_c_error_rel": 0.2404006677796366,
+        "R_min_error_rel": 0.719621715666441,
+        "interface_R12_mismatch": 2.2404728477622397e-06,
+        "interface_V12_mismatch": 7.712174659250802e-06,
+        "interface_R23_mismatch": 1.6128713046069602e-06,
+        "interface_V23_mismatch": 1.4444857777793845e-05,
+        "interface_pass": true
+      },
+      "causal": {
+        "global_L2": 0.5772848069399719,
+        "collapse_L2": 0.7916454823529266,
+        "phase_L2": 0.09615276932700256,
+        "t_c_error_rel": 0.7370880765925495,
+        "R_min_error_rel": 1.182137394309966
+      }
+    },
+    "3": {
+      "decomposition": {
+        "global_L2": 0.23296148521289115,
+        "collapse_L2": 0.30040721188195935,
+        "phase_L2": 0.12062475520244564,
+        "t_c_error_rel": 0.2404006677796366,
+        "R_min_error_rel": 0.6904760217139544,
+        "interface_R12_mismatch": 1.8876704260561632e-06,
+        "interface_V12_mismatch": 7.66387293206613e-06,
+        "interface_R23_mismatch": 1.1060776045851945e-06,
+        "interface_V23_mismatch": 1.4551549620488431e-05,
+        "interface_pass": true
+      },
+      "causal": {
+        "global_L2": 0.5837707917859097,
+        "collapse_L2": 0.8002558043784532,
+        "phase_L2": 0.09978170365242676,
+        "t_c_error_rel": 0.7340865758421743,
+        "R_min_error_rel": 1.181626355197077
+      }
+    },
+    "4": {
+      "decomposition": {
+        "global_L2": 0.23075945681515767,
+        "collapse_L2": 0.29733753366626187,
+        "phase_L2": 0.12011548498359079,
+        "t_c_error_rel": 0.2404006677796366,
+        "R_min_error_rel": 0.732806390573985,
+        "interface_R12_mismatch": 2.5597591597006278e-06,
+        "interface_V12_mismatch": 5.653076702320539e-05,
+        "interface_R23_mismatch": 1.514970471353443e-06,
+        "interface_V23_mismatch": 1.5756268088556958e-06,
+        "interface_pass": true
+      },
+      "causal": {
+        "global_L2": 0.5831090799376968,
+        "collapse_L2": 0.7994195510952488,
+        "phase_L2": 0.09903919757670028,
+        "t_c_error_rel": 0.7350870760922994,
+        "R_min_error_rel": 1.1813321994026036
+      }
+    }
+  },
+  "summary": {
+    "n_seeds": 5,
+    "interface_pass_count": 5,
+    "interface_target_R": 1e-05,
+    "interface_target_V": 0.0001,
+    "gate_4_of_5": true
+  }
+}

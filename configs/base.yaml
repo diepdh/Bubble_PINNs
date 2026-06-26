@@ -1,0 +1,36 @@
+# Physical and simulation parameters for collapse-aware PINNs on Rayleigh-Plesset equation
+
+# Physical constants
+rho: 1000.0         # Density of liquid (kg/m^3)
+mu: 0.001           # Dynamic viscosity (Pa*s)
+sigma: 0.072        # Surface tension (N/m)
+R0: 0.00005         # Initial radius R0 = 50 micrometers (m)
+k: 1.0              # Polytropic index
+p_atm: 101325.0     # Atmospheric pressure (Pa)
+c_l: 1500.0         # Speed of sound in liquid (m/s)
+
+# Safety guard parameters
+eta_R: 0.0001       # Default radius guard factor eta_R = 10^-4
+eta_R_sweep:
+  - 0.001
+  - 0.0001
+  - 0.00001
+
+# Forcing amplitude and sweep parameters
+epsilon_list:
+  - 0.00001         # Case A1 (10^-5)
+  - 0.0001          # Case A2 (10^-4)
+  - 0.001           # Case B1 (10^-3)
+  - 0.01            # Case B2 (10^-2)
+  - 0.1             # Case B3 (10^-1)
+  - 0.5             # Case C1 (0.5)
+  - 1.0             # Case C2 (1.0)
+
+# Forcing frequency and sweep parameters
+frequency_ratio: 1.0
+frequency_ratio_sweep:
+  - 0.5
+  - 0.75
+  - 1.0
+  - 1.25
+  - 1.5

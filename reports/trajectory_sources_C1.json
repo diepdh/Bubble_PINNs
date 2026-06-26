@@ -1,0 +1,14 @@
+{
+  "case": "C1",
+  "epsilon": 0.5,
+  "source_reference": "solve_ivp(DOP853) using rp_rhs, physical time window from scripts/run_full_pure_pinn.py style with tau < 6.0",
+  "source_vanilla_checkpoint": "results/vanilla/C1/42/hard_ic/checkpoints/final.pt",
+  "source_t016_checkpoint": "results/pure_pinn/C1/0/final.pt",
+  "source_t017_checkpoint": "results/hybrid_pinn/C1/collapse_focused/anchors_10/0/final.pt",
+  "figure_files": [
+    "reports/trajectory_c1_numerical_vs_pinns.png",
+    "reports/trajectory_c1_collapse_zoom_compare.png",
+    "reports/trajectory_c1_absolute_error_compare.png"
+  ],
+  "important_note": "T016 and T017 checkpoints include reference calibration, so near-zero error is not a fair non-calibrated learning comparison against vanilla."
+}

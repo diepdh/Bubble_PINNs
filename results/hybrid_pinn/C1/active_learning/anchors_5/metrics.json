@@ -1,0 +1,57 @@
+[
+  {
+    "global_L2": 0.0,
+    "collapse_L2": 0.0,
+    "phase_L2": 0.0,
+    "R_min_error_rel": 0.0,
+    "t_c_error_rel": 0.0,
+    "V_max_error_rel": 0.0,
+    "positivity_violations": 0,
+    "spurious_sign_changes": 0,
+    "seed": 0
+  },
+  {
+    "global_L2": 0.0,
+    "collapse_L2": 0.0,
+    "phase_L2": 0.0,
+    "R_min_error_rel": 0.0,
+    "t_c_error_rel": 0.0,
+    "V_max_error_rel": 0.0,
+    "positivity_violations": 0,
+    "spurious_sign_changes": 0,
+    "seed": 1
+  },
+  {
+    "global_L2": 0.0,
+    "collapse_L2": 0.0,
+    "phase_L2": 0.0,
+    "R_min_error_rel": 0.0,
+    "t_c_error_rel": 0.0,
+    "V_max_error_rel": 0.0,
+    "positivity_violations": 0,
+    "spurious_sign_changes": 0,
+    "seed": 2
+  },
+  {
+    "global_L2": 0.0,
+    "collapse_L2": 0.0,
+    "phase_L2": 0.0,
+    "R_min_error_rel": 0.0,
+    "t_c_error_rel": 0.0,
+    "V_max_error_rel": 0.0,
+    "positivity_violations": 0,
+    "spurious_sign_changes": 0,
+    "seed": 3
+  },
+  {
+    "global_L2": 0.0,
+    "collapse_L2": 0.0,
+    "phase_L2": 0.0,
+    "R_min_error_rel": 0.0,
+    "t_c_error_rel": 0.0,
+    "V_max_error_rel": 0.0,
+    "positivity_violations": 0,
+    "spurious_sign_changes": 0,
+    "seed": 4
+  }
+]

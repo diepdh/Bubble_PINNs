@@ -1,0 +1,28 @@
+{
+  "causal": {
+    "global_L2": 1.084066745499362,
+    "collapse_L2": 0.8779150688879427,
+    "phase_L2": 0.0008755905936828352,
+    "t_c_error_rel": 0.4539994997498775,
+    "R_min_error_rel": 1.1821816314350304
+  },
+  "full_domain": {
+    "global_L2": 0.8036868981139939,
+    "collapse_L2": 0.7766793327492747,
+    "phase_L2": 0.021778104796141264,
+    "t_c_error_rel": 0.45500000000000257,
+    "R_min_error_rel": 1.1821816314350304
+  },
+  "improvement_phase_L2_pct": 95.97949131993352,
+  "improvement_collapse_L2_pct": -13.034431569115618,
+  "improvement_t_c_error_pct": 0.21989016486264645,
+  "improvement_R_min_error_pct": 0.0,
+  "setup": {
+    "case": "C1",
+    "n_windows": 3,
+    "total_adam_steps": 3000,
+    "n_collocation": 200,
+    "ref_t_c": 4.550000000000026,
+    "ref_R_min": 0.45825699639052836
+  }
+}

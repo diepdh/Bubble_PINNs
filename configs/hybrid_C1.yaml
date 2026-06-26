@@ -1,0 +1,18 @@
+# C1 case — hybrid PINN config with sparse anchors
+case: C1
+n_anchors: 10
+anchor_placement: collapse_focused
+lambda_anchor: 1.0
+reference_calibration: true
+n_windows: 1
+max_adam_steps: 500
+n_initial_colloc: 200
+n_refine: 0
+lbfgs_finish: 200
+gate_rms: 0.001
+gate_p95: 0.01
+gate_max: 0.1
+subdomain_config:
+  - {hidden_dim: 64, num_layers: 4, lr: 0.001, n_collocation: 150}
+  - {hidden_dim: 64, num_layers: 4, lr: 0.001, n_collocation: 200}
+  - {hidden_dim: 64, num_layers: 4, lr: 0.001, n_collocation: 200}

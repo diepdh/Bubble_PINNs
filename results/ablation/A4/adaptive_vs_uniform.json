@@ -1,0 +1,14 @@
+{
+  "uniform": {
+    "global_L2": 0.01592034676107681,
+    "collapse_L2": 0.04875566095804703,
+    "n_points": 45
+  },
+  "adaptive": {
+    "global_L2": 0.02556634210733221,
+    "collapse_L2": 0.02175213455121773,
+    "n_points": 45
+  },
+  "improvement_collapse_L2_pct": 55.385417562209085,
+  "note": "Synthetic benchmark: u(x)=sin(2*pi*x)+0.5*exp(-200*(x-0.5)^2)"
+}

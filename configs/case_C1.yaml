@@ -1,0 +1,11 @@
+# Case C1: epsilon = 0.5 (collapse-inducing forcing)
+rho: 1000.0
+mu: 0.001
+sigma: 0.072
+R0: 0.00005
+k: 1.0
+p_atm: 101325.0
+c_l: 1500.0
+eta_R: 0.0001
+epsilon: 0.5
+frequency_ratio: 1.0
